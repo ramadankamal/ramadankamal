@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-label="Abstract ASCII identity portrait">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06090D"/>
+      <stop offset="50%" stop-color="#0C141C"/>
+      <stop offset="100%" stop-color="#070B10"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#8A7CFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7CFFCB" stop-opacity="0.7"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="inner"><rect x="70" y="70" width="760" height="760" rx="28"/></clipPath>
+    <pattern id="scan" width="900" height="8" patternUnits="userSpaceOnUse">
+      <rect width="900" height="1" y="0" fill="#9ADFFF" opacity="0.03"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="900" rx="36" fill="url(#bg)"/>
+  <rect x="70" y="70" width="760" height="760" rx="28" fill="none" stroke="url(#aurora)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g clip-path="url(#inner)">
+    <ellipse cx="450" cy="360" rx="300" ry="240" fill="#00D4FF" opacity="0.05"/>
+    <ellipse cx="520" cy="520" rx="260" ry="220" fill="#7B61FF" opacity="0.05"/>
+    <!-- ASCII portrait (original abstract) -->
+    <g font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#7FDFFF" opacity="0.92">
+      <text x="110" y="170" xml:space="preserve">                    .:::-===++++===-:::.                    </text>
+      <text x="110" y="190" xml:space="preserve">               .:-=+*##%%%%%%%%%%%%##*+=-:.               </text>
+      <text x="110" y="210" xml:space="preserve">            .-+*#%%%%%%%%%%%%%%%%%%%%%%%%%%#*+-.            </text>
+      <text x="110" y="230" xml:space="preserve">          :+#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#+:          </text>
+      <text x="110" y="250" xml:space="preserve">        =#%%%%%%%%%%%%%%#*++==++*#%%%%%%%%%%%%%%#=        </text>
+      <text x="110" y="270" xml:space="preserve">      =#%%%%%%%%%%%#=:..          ..:=#%%%%%%%%%%%#=      </text>
+      <text x="110" y="290" xml:space="preserve">     *%%%%%%%%%%#+:                    :+#%%%%%%%%%%*     </text>
+      <text x="110" y="310" xml:space="preserve">   .#%%%%%%%%%#-     .:-=+*####*+=-:.     -#%%%%%%%%%#.   </text>
+      <text x="110" y="330" xml:space="preserve">  .#%%%%%%%%%-    :+#%%%%%%%%%%%%%%#+:    -%%%%%%%%%%#.  </text>
+      <text x="110" y="350" xml:space="preserve">  *%%%%%%%%%:   .+%%%%%%%%%%%%%%%%%%%%+.   :%%%%%%%%%*  </text>
+      <text x="110" y="370" xml:space="preserve"> =%%%%%%%%%.   =%%%%%%%%%#****#%%%%%%%%%=   .%%%%%%%%%= </text>
+      <text x="110" y="390" xml:space="preserve"> #%%%%%%%%=   +%%%%%%%%+.      .+%%%%%%%%+   =%%%%%%%%# </text>
+      <text x="110" y="410" xml:space="preserve">.%%%%%%%%#   =%%%%%%%%=  .----.  =%%%%%%%%=   #%%%%%%%%.</text>
+      <text x="110" y="430" xml:space="preserve">=%%%%%%%%*  .%%%%%%%%*  :%%%%:  *%%%%%%%%.  *%%%%%%%%=</text>
+      <text x="110" y="450" xml:space="preserve">*%%%%%%%%+  :%%%%%%%%#  :%%%%:  #%%%%%%%%:  +%%%%%%%%*</text>
+      <text x="110" y="470" xml:space="preserve">#%%%%%%%%+  :%%%%%%%%%+  .--.  +%%%%%%%%%:  +%%%%%%%%#</text>
+      <text x="110" y="490" xml:space="preserve">#%%%%%%%%*  .%%%%%%%%%%*:    :*%%%%%%%%%%.  *%%%%%%%%#</text>
+      <text x="110" y="510" xml:space="preserve">=%%%%%%%%#   =%%%%%%%%%%%%**%%%%%%%%%%%%=   #%%%%%%%%=</text>
+      <text x="110" y="530" xml:space="preserve">.%%%%%%%%%:   +%%%%%%%%%%%%%%%%%%%%%%%%%%+   :%%%%%%%%%.</text>
+      <text x="110" y="550" xml:space="preserve"> +%%%%%%%%%:   -%%%%%%%%%%%%%%%%%%%%%%%%-   :%%%%%%%%%+ </text>
+      <text x="110" y="570" xml:space="preserve">  #%%%%%%%%#    :*%%%%%%%%%%%%%%%%%%%%*:    #%%%%%%%%#  </text>
+      <text x="110" y="590" xml:space="preserve">  .%%%%%%%%%#.    :=#%%%%%%%%%%%%%%#=:    .#%%%%%%%%%.  </text>
+      <text x="110" y="610" xml:space="preserve">   :%%%%%%%%%%+.     .:-==++++==--:.     .+%%%%%%%%%%:   </text>
+      <text x="110" y="630" xml:space="preserve">    =%%%%%%%%%%%*-                    -*%%%%%%%%%%%=    </text>
+      <text x="110" y="650" xml:space="preserve">     :#%%%%%%%%%%%%#+-:..      ..:-+#%%%%%%%%%%%%#:     </text>
+      <text x="110" y="670" xml:space="preserve">       =%%%%%%%%%%%%%%%%%%######%%%%%%%%%%%%%%%%%%=       </text>
+      <text x="110" y="690" xml:space="preserve">        .=#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#=.        </text>
+      <text x="110" y="710" xml:space="preserve">          .-+#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#+-.          </text>
+      <text x="110" y="730" xml:space="preserve">             .:=+*##%%%%%%%%%%%%%%%%%%##*+=:.             </text>
+      <text x="110" y="750" xml:space="preserve">                  ..:-==++********++==-:..                  </text>
+    </g>
+    <!-- aurora wash -->
+    <g font-family="Consolas, 'Courier New', monospace" font-size="16" fill="url(#aurora)" opacity="0.35" filter="url(#glow)">
+      <text x="110" y="370" xml:space="preserve"> =%%%%%%%%%.   =%%%%%%%%%#****#%%%%%%%%%=   .%%%%%%%%%= </text>
+      <text x="110" y="430" xml:space="preserve">=%%%%%%%%*  .%%%%%%%%*  :%%%%:  *%%%%%%%%.  *%%%%%%%%=</text>
+      <text x="110" y="450" xml:space="preserve">*%%%%%%%%+  :%%%%%%%%#  :%%%%:  #%%%%%%%%:  +%%%%%%%%*</text>
+      <text x="110" y="510" xml:space="preserve">=%%%%%%%%#   =%%%%%%%%%%%%**%%%%%%%%%%%%=   #%%%%%%%%=</text>
+    </g>
+    <!-- scanline overlay -->
+    <rect x="70" y="70" width="760" height="760" fill="url(#scan)"/>
+    <rect x="70" y="70" width="760" height="120" fill="url(#aurora)" opacity="0.03">
+      <animate attributeName="y" values="70;710;70" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="90" y1="120" x2="810" y2="120" stroke="#7FE9FF" stroke-opacity="0.25" stroke-width="1">
+      <animate attributeName="y1" values="120;780;120" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="120;780;120" dur="8s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  <!-- frame labels -->
+  <text x="450" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="10" text-anchor="middle" fill="#7FA6B8">LIVING IDENTITY</text>
+  <text x="450" y="868" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="4" text-anchor="middle" fill="#5F8A9A">RAMADAN.KAMAL // SIGNAL: ACTIVE</text>
+  <g fill="#00D4FF" filter="url(#glow)">
+    <circle cx="70" cy="70" r="3"/><circle cx="830" cy="70" r="3"/><circle cx="70" cy="830" r="3"/><circle cx="830" cy="830" r="3"/>
+  </g>
+</svg>

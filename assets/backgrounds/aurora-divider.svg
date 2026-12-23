@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="120" viewBox="0 0 1600 120">
+  <defs>
+    <linearGradient id="a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#7B61FF" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#00D4FF" stop-opacity="0.55"/>
+      <stop offset="80%" stop-color="#7CFFCB" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="1600" height="120" fill="none"/>
+  <path d="M0 70 C 200 20, 350 110, 550 60 S 900 10, 1100 65 S 1400 110, 1600 50" fill="none" stroke="url(#a)" stroke-width="2.5"/>
+  <path d="M0 78 C 220 40, 360 120, 560 78 S 920 30, 1120 80 S 1400 120, 1600 68" fill="none" stroke="#8FE9FF" stroke-opacity="0.18" stroke-width="1"/>
+  <g filter="url(#g)">
+    <circle cx="800" cy="62" r="4" fill="#9AF0FF"/>
+  </g>
+  <circle cx="800" cy="62" r="2" fill="#EFFFFF"/>
+  <text x="800" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="18" text-anchor="middle" fill="#8FB7C9" opacity="0.9">?</text>
+</svg>

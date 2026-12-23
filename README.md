@@ -1,134 +1,195 @@
-﻿<div align="center">
-  <img src="assets/banner.svg" alt="Ramadan Kamal — Building Digital Experiences. Engineering What's Next." width="100%" />
+<div align="center">
+  <img src="assets/identity/hero.svg" alt="Ramadan Kamal ? living identity hero with 3D wordmark and abstract ASCII portrait" width="100%" />
+</div>
+
+<div align="center">
+  <img src="assets/backgrounds/aurora-divider.svg" alt="" width="100%" />
+</div>
+
+## ? &nbsp;About
+
+<samp>
+I'm Ramadan Kamal, an IT student and software developer based in Alexandria, Egypt. I'm in my second year at Borg El Arab Technological University (BATU), studying Information Technology at the Faculty of Industry & Energy (2026?2027).
+</samp>
+
+<br/>
+<samp>
+I care about building modern, practical software ? the kind that feels clear, useful, and well-made. I enjoy exploring web technologies, understanding how systems fit together, and turning ideas into working digital experiences through steady hands-on practice.
+</samp>
+
+<br/><br/>
+
+<div align="center">
+  <samp><b>Now</b> &nbsp;?&nbsp; sharpening software foundations &nbsp;?&nbsp; building for the web &nbsp;?&nbsp; learning through real projects</samp>
 </div>
 
 <br/>
 
 <div align="center">
-  <p>
-    <a href="https://github.com/ramadankamal">
-      <img src="https://img.shields.io/badge/GitHub-ramadankamal-0B1117?style=for-the-badge&logo=github&logoColor=F5F8FA&labelColor=0B1117&color=00A9C7" alt="GitHub" />
-    </a>
-    &nbsp;
-    <a href="https://www.linkedin.com/in/ramadan-kamal-846556399/">
-      <img src="https://img.shields.io/badge/LinkedIn-Ramadan%20Kamal-0B1117?style=for-the-badge&logo=linkedin&logoColor=F5F8FA&labelColor=0B1117&color=00A9C7" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <img src="https://img.shields.io/badge/Alexandria%2C%20Egypt-0B1117?style=for-the-badge&logo=googlemaps&logoColor=00D4FF&labelColor=0B1117&color=1A242D" alt="Location: Alexandria, Egypt" />
-  </p>
+  <img src="assets/backgrounds/aurora-divider.svg" alt="" width="100%" />
+</div>
+
+## ? &nbsp;Skills
+
+<div align="center">
+  <samp>Building with / exploring ? kept honest, growing over time.</samp>
+  <br/><br/>
+  <img src="assets/skills/stack-map.svg" alt="Technology spectrum showing verified core tools and technologies being explored" width="100%" />
 </div>
 
 <br/>
 
-## About
-
-I'm **Ramadan Kamal**, an IT student and software developer based in Alexandria, Egypt. I'm currently in my second year at **Borg El Arab Technological University (BATU)**, studying Information Technology at the Faculty of Industry & Energy.
-
-I'm interested in building modern applications, understanding how software systems fit together, and turning ideas into practical digital solutions. I enjoy exploring web technologies, experimenting with different languages and frameworks, and learning through real projects that sharpen both my technical thinking and my problem-solving skills.
-
-<br/>
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h3>At a Glance</h3>
-      <p><strong>Name:</strong> Ramadan Kamal</p>
-      <p><strong>Role:</strong> IT Student | Software Developer</p>
-      <p><strong>University:</strong> Borg El Arab Technological University</p>
-      <p><strong>Department:</strong> Information Technology</p>
-      <p><strong>Academic Year:</strong> 2026–2027 (Second Year)</p>
-      <p><strong>Focus:</strong> Modern applications, web technologies, and practical software solutions</p>
-    </td>
-    <td valign="top" width="50%">
-      <h3>Current Direction</h3>
-      <p>• Building a stronger foundation in software engineering.</p>
-      <p>• Exploring modern web development and application design.</p>
-      <p>• Learning by creating, testing, and improving real projects.</p>
-      <p>• Growing through curiosity, consistency, and hands-on practice.</p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## Technology Ecosystem
-
-<p>Core technologies I use in hands-on learning and project building. This section is intentionally kept evidence-based and can expand as verified projects are added.</p>
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h3>Web Foundations</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark&perline=5" alt="HTML, CSS, JavaScript" />
-      </p>
-      <p>Building clean interfaces and interactive browser experiences with core web technologies.</p>
-    </td>
-    <td valign="top" width="50%">
-      <h3>Workflow</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=git,vscode&theme=dark&perline=5" alt="Git, VS Code" />
-      </p>
-      <p>Versioned, iterative development with a focus on clarity and steady improvement.</p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## Featured Projects
-
-<p>Selected public work and experiments live on my GitHub profile. This space is reserved for projects that reflect real learning, implementation, and problem-solving.</p>
-
 <div align="center">
-  <a href="https://github.com/ramadankamal?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20Public%20Repositories-0B1117?style=for-the-badge&logo=github&logoColor=00D4FF&labelColor=0B1117&color=111920" alt="Explore public repositories" />
-  </a>
+  <table>
+    <tr>
+      <td align="center" valign="top" width="50%">
+        <samp><b>Building with</b></samp><br/><br/>
+        <img src="https://skillicons.dev/icons?i=html,css,js,git,vscode&theme=dark&perline=5" alt="HTML, CSS, JavaScript, Git, VS Code" />
+      </td>
+      <td align="center" valign="top" width="50%">
+        <samp><b>Exploring / learning</b></samp><br/><br/>
+        <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,cs,dotnet,postgres,supabase,prisma,linux&theme=dark&perline=5" alt="TypeScript, React, Next.js, Tailwind CSS, C#, .NET, PostgreSQL, Supabase, Prisma, Linux" />
+      </td>
+    </tr>
+  </table>
+  <br/>
+  <sub><samp>?Building with? reflects hands-on use. ?Exploring? reflects technologies I'm actively learning (not claimed proficiency).</samp></sub>
 </div>
 
 <br/>
 
-<table>
-  <tr>
-    <td valign="top" width="100%">
-      <h3>Project Showcase</h3>
-      <p>Projects are curated from public repositories to keep this profile accurate and evidence-based. Each featured build should highlight the problem it solves, the stack behind it, and the engineering decisions that shaped it.</p>
-      <p><em>Featured project cards can be added here once repository details, descriptions, and demo links are verified.</em></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="assets/backgrounds/aurora-divider.svg" alt="" width="100%" />
+</div>
 
-<br/>
-
-## GitHub Analytics
+## ? &nbsp;Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ramadankamal&show_icons=true&hide_border=true&bg_color=0B1117&title_color=00D4FF&text_color=D7E3EC&icon_color=00D4FF&ring_color=00D4FF" alt="Ramadan Kamal's GitHub stats" height="165" />
+  <samp>Live GitHub signals ? rendered from real profile data.</samp>
+  <br/><br/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ramadankamal&show_icons=true&hide_border=true&bg_color=0B1117&title_color=7FE9FF&text_color=C9D8E5&icon_color=7FE9FF&ring_color=7B61FF&rank_icon=github" alt="Ramadan Kamal's GitHub stats" height="170" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramadankamal&layout=compact&hide_border=true&bg_color=0B1117&title_color=00D4FF&text_color=D7E3EC" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramadankamal&layout=compact&hide_border=true&bg_color=0B1117&title_color=7FE9FF&text_color=C9D8E5" alt="Top languages used in public repositories" height="170" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ramadankamal&hide_border=true&background=0B1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=D7E3EC&dates=8FA3B8&currStreakNum=F5F8FA&sideNums=F5F8FA&stroke=1A242D" alt="GitHub streak" width="70%" />
-</div>
-
-<br/>
-
-## Connect
-
-<div align="center">
-  <p>Open to learning, collaboration, and meaningful software projects.</p>
-  <p>
-    <a href="https://github.com/ramadankamal">GitHub</a>
-    &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/ramadan-kamal-846556399/">LinkedIn</a>
-  </p>
+  <img src="https://streak-stats.demolab.com?user=ramadankamal&hide_border=true&background=0B1117&ring=7FE9FF&fire=7B61FF&currStreakLabel=7FE9FF&sideLabels=C9D8E5&dates=7F93A3&currStreakNum=F3F8FB&sideNums=F3F8FB&stroke=1A2630" alt="GitHub contribution streak for ramadankamal" width="72%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1117,50:0F2A33,100:00A9C7&height=120&section=footer" width="100%" alt="Footer wave" />
+  <img src="assets/backgrounds/aurora-divider.svg" alt="" width="100%" />
+</div>
+
+## ? &nbsp;Projects
+
+<div align="center">
+  <samp>A growing constellation of real work. Public repositories are the source of truth.</samp>
+  <br/><br/>
+  <img src="assets/projects/constellation.svg" alt="Project constellation showing verified public repositories" width="100%" />
+</div>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="assets/projects/aura-logo.png" alt="AURA project logo" width="120" />
+        <br/>
+        <samp><b>AURA</b></samp>
+      </div>
+      <br/>
+      <samp>AURA Digital ? a clean one-page digital link hub for a men's fashion store (AURA), giving customers quick access to social/contact/payment links via a QR-ready page.</samp>
+      <br/><br/>
+      <samp><b>Verified stack:</b> Next.js, React, TypeScript, Tailwind CSS (per repo README/package.json)</samp>
+      <br/>
+      <samp><b>Source:</b> <a href="https://github.com/ramadankamal/AURA">github.com/ramadankamal/AURA</a></samp>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="assets/projects/mtclub-logo.png" alt="MT Club project logo" width="120" />
+        <br/>
+        <samp><b>MT Club</b></samp>
+      </div>
+      <br/>
+      <samp>The public MT Club website ? a multi-route Next.js app (home/about/events/team/join) with Arabic/RTL support, membership application flow, and authenticated club-management features (attendance, admin, reports) backed by Prisma/PostgreSQL.</samp>
+      <br/><br/>
+      <samp><b>Verified stack:</b> Next.js (App Router), TypeScript, Tailwind CSS, Prisma/PostgreSQL, Supabase (per repo README/package.json)</samp>
+      <br/>
+      <samp><b>Source:</b> <a href="https://github.com/ramadankamal/MTClub">github.com/ramadankamal/MTClub</a> &nbsp;?&nbsp; <a href="https://mtclub.vercel.app">mtclub.vercel.app</a></samp>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<div align="center">
+  <sub><samp>Only public repositories with verified README/package metadata are described above. More work: <a href="https://github.com/ramadankamal?tab=repositories">all repositories</a>.</samp></sub>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/backgrounds/aurora-divider.svg" alt="" width="100%" />
+</div>
+
+## ? &nbsp;Highlights
+
+<div align="center">
+  <table>
+    <tr>
+      <td valign="top" width="33%">
+        <samp><b>?? Academic Path</b></samp><br/><br/>
+        <samp>Second-year IT student at Borg El Arab Technological University (BATU), Faculty of Industry &amp; Energy ? 2026?2027.</samp>
+      </td>
+      <td valign="top" width="33%">
+        <samp><b>?? Hands-on Building</b></samp><br/><br/>
+        <samp>Building real web projects ? from a QR-ready brand hub (AURA) to a full club platform (MT Club) ? with a focus on clear structure and usable results.</samp>
+      </td>
+      <td valign="top" width="33%">
+        <samp><b>?? Based in Alexandria</b></samp><br/><br/>
+        <samp>Growing as a software developer in Alexandria, Egypt ? curious, consistent, and focused on practical problem-solving.</samp>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/backgrounds/aurora-divider.svg" alt="" width="100%" />
+</div>
+
+## ? &nbsp;Contribution Activity
+
+<div align="center">
+  <samp>Real contribution history from GitHub.</samp>
+  <br/><br/>
+  <img src="https://ghchart.rshah.org/00D4FF/ramadankamal" alt="Ramadan Kamal's GitHub contribution chart" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/backgrounds/aurora-divider.svg" alt="" width="100%" />
+</div>
+
+## ? &nbsp;Contact
+
+<div align="center">
+  <samp><b>Let's build something meaningful.</b></samp>
+  <br/><br/>
+  <samp>Open to learning, collaboration, and thoughtful software work.</samp>
+  <br/><br/>
+  <a href="https://github.com/ramadankamal"><img src="https://img.shields.io/badge/GitHub-ramadankamal-0B1117?style=for-the-badge&logo=github&logoColor=F3F8FB&labelColor=0B1117&color=16242D" alt="GitHub" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ramadan-kamal-846556399/"><img src="https://img.shields.io/badge/LinkedIn-Ramadan_Kamal-0B1117?style=for-the-badge&logo=linkedin&logoColor=F3F8FB&labelColor=0B1117&color=16242D" alt="LinkedIn" /></a>
+  <br/><br/>
+  <samp>Alexandria, Egypt &nbsp;?&nbsp; Borg El Arab Technological University</samp>
+  <br/><br/>
+  <sub><samp>Designed with intent. Built with evidence.</samp></sub>
 </div>
