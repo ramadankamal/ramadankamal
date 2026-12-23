@@ -53,45 +53,23 @@ I'm interested in building modern applications, understanding how software syste
 
 ## Technology Ecosystem
 
-<p>A focused set of technologies I explore and work with across my development journey.</p>
+<p>Core technologies I use in hands-on learning and project building. This section is intentionally kept evidence-based and can expand as verified projects are added.</p>
 
 <table>
   <tr>
-    <td valign="top" width="33%">
-      <h3>Languages</h3>
+    <td valign="top" width="50%">
+      <h3>Web Foundations</h3>
       <p>
-        <img src="https://skillicons.dev/icons?i=cs,js,ts,html,css&theme=dark&perline=5" alt="C#, JavaScript, TypeScript, HTML, CSS" />
+        <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark&perline=5" alt="HTML, CSS, JavaScript" />
       </p>
+      <p>Building clean interfaces and interactive browser experiences with core web technologies.</p>
     </td>
-    <td valign="top" width="33%">
-      <h3>Frontend</h3>
+    <td valign="top" width="50%">
+      <h3>Workflow</h3>
       <p>
-        <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark&perline=5" alt="React, Next.js, Tailwind CSS" />
+        <img src="https://skillicons.dev/icons?i=git,vscode&theme=dark&perline=5" alt="Git, VS Code" />
       </p>
-    </td>
-    <td valign="top" width="33%">
-      <h3>Backend & Frameworks</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=dotnet&theme=dark&perline=5" alt=".NET" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="33%">
-      <h3>Databases</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=postgres,supabase,prisma&theme=dark&perline=5" alt="PostgreSQL, Supabase, Prisma" />
-      </p>
-    </td>
-    <td valign="top" width="33%">
-      <h3>Tools & Platforms</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=git,linux,vscode&theme=dark&perline=5" alt="Git, Linux, VS Code" />
-      </p>
-    </td>
-    <td valign="top" width="33%">
-      <h3>Approach</h3>
-      <p>Clean structure. Practical solutions. Continuous learning.</p>
+      <p>Versioned, iterative development with a focus on clarity and steady improvement.</p>
     </td>
   </tr>
 </table>
